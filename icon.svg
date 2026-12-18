@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Forget-me-not">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1c2b4a"/>
+      <stop offset="1" stop-color="#0b1324"/>
+    </linearGradient>
+    <linearGradient id="petal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8fd3ff"/>
+      <stop offset="1" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="core" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe680"/>
+      <stop offset="1" stop-color="#f5b638"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bg)"/>
+  <g transform="translate(64 58)">
+    <g fill="url(#petal)">
+      <ellipse cx="0" cy="-26" rx="13" ry="19"/>
+      <ellipse cx="24.7" cy="-8" rx="13" ry="19" transform="rotate(72 24.7 -8)"/>
+      <ellipse cx="15.3" cy="21" rx="13" ry="19" transform="rotate(144 15.3 21)"/>
+      <ellipse cx="-15.3" cy="21" rx="13" ry="19" transform="rotate(216 -15.3 21)"/>
+      <ellipse cx="-24.7" cy="-8" rx="13" ry="19" transform="rotate(288 -24.7 -8)"/>
+    </g>
+    <circle r="9.5" fill="url(#core)"/>
+    <circle r="3.6" fill="#fff7d6"/>
+  </g>
+  <path d="M64 92c6 4 6 14 0 20-6-6-6-16 0-20z" fill="#2f8f5b" opacity="0.9"/>
+  <path d="M64 100c-8-1-13-5-15-11 8 0 13 4 15 11z" fill="#36a06a" opacity="0.8"/>
+  <path d="M64 100c8-1 13-5 15-11-8 0-13 4-15 11z" fill="#36a06a" opacity="0.8"/>
+</svg>

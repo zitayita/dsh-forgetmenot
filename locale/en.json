@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Forget-me-not",
+    "description": "Long-term memory for any DSH agent: remember, recall, forget — with auto-recall, daily snapshots and export/import so memories survive restarts and reinstalls.",
+    "detail": "docs/DETAIL.md"
+  }
+}

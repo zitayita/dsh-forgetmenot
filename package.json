@@ -1,0 +1,43 @@
+{
+  "name": "@zitayita/dsh-forgetmenot",
+  "version": "0.1.3",
+  "type": "module",
+  "description": "Long-term memory for any DSH agent: remember, recall, forget — with auto-recall, daily snapshots and export/import, so memories don't silently disappear. 给任何 DSH 会话一个不会悄悄丢失的长期记忆。",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "memory",
+    "recall",
+    "long-term-memory",
+    "forget-me-not"
+  ],
+  "license": "MIT",
+  "author": "zitayita",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.png",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zitayita/dsh-forgetmenot.git"
+  },
+  "homepage": "https://github.com/zitayita/dsh-forgetmenot#readme",
+  "bugs": {
+    "url": "https://github.com/zitayita/dsh-forgetmenot/issues"
+  }
+}

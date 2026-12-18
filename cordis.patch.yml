@@ -1,0 +1,7 @@
+- insert:
+    - id: forgetmenot
+      name: "@zitayita/dsh-forgetmenot"
+      config:
+        autoRecall: true
+        autoCapture: true
+        maxItems: 500
